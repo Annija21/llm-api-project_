@@ -1,0 +1,2 @@
+Man ir pieredze web izstrādē ar HTML un CSS, bet Python lietojis maz.
+

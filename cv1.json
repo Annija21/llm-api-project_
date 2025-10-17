@@ -1,0 +1,13 @@
+{
+  "match_score": 3,
+  "summary": "Kandidāta CV atbilstības līmenis ir 3%.",
+  "strengths": [
+    "Pieredze IT jomā",
+    "Spēja strādāt komandā"
+  ],
+  "missing_requirements": [
+    "Mašīnmācīšanās zināšanas",
+    "Vadības pieredze"
+  ],
+  "verdict": "not a match"
+}
